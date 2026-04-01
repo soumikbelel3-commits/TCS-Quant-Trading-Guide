@@ -1,0 +1,13 @@
+yfinance
+pandas
+numpy
+matplotlib
+scipy
+statsmodels
+ta
+mplfinance
+plotly
+scikit-learn
+xgboost
+pyportfolioopt
+streamlit
